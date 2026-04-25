@@ -1,0 +1,16 @@
+Smiles,Scaffoldhash,Ringsize,Mol_wt,Num_atoms,Confidence,Sfs-prob,Finalverdict
+CC(=O)Oc1ccccc1C(=O)O,975f4ba64117f4dc65044299552ee698,6,180.15899999999996,13,,,ERROR: Invalid SMILES — Largest ring size is 6; macrocycle requires ring size >= 12.
+CC(C)Cc1ccc(cc1)C(C)C(=O)O,975f4ba64117f4dc65044299552ee698,6,206.28499999999997,15,,,ERROR: Invalid SMILES — Largest ring size is 6; macrocycle requires ring size >= 12.
+Cn1cnc2c1c(=O)n(c(=O)n2C)C,ba19992b82636403e3b9e03138720e4a,6,194.194,14,,,ERROR: Invalid SMILES — Largest ring size is 6; macrocycle requires ring size >= 12.
+CCO,d41d8cd98f00b204e9800998ecf8427e,0,46.069,3,,,ERROR: Invalid SMILES — Input is acyclic (no ring found). Provide a macrocyclic SMILES.
+CC[C@@H]1NC(=O)[C@H]([C@H](O)[C@H](C)C/C=C/C)N(C)C(=O)[C@H](C(C)C)N(C)C(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](CC(C)C)N(C)C(=O)[C@@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@@H](NC(=O)[C@@H](NC1=O)[C@@H](C)O)C(C)C,d39780b0482367bd342752b928b050bf,30,1105.4739999999995,78,high,0.954,Synthesizable
+N1NNNNNNNNNNNN1,65d1c22cbd184550b3c4615810937edd,13,195.19500000000008,13,high,0.999,Synthesizable
+CC(=O)N,d41d8cd98f00b204e9800998ecf8427e,0,59.068,4,,,ERROR: Invalid SMILES — Input is acyclic (no ring found). Provide a macrocyclic SMILES.
+CC(C)NC(=O)C[C@@H]1CCN2C[C@@H]1C=CCOc1ccccc1CN(C(=O)c1ccccc1)CC2=O,86719701406ddba7a3d5fa23e21af8fa,13,489.6160000000002,36,moderate,0.3128,Not Synthesizable
+CCCCCOC(=O)N(CCC)CC(O)C(CC1=CC=CC=C1)NC(=O)OC2COC3OCCC23,e00cb363219885f6c62c499bd9692cd5,6,492.6130000000002,35,,,ERROR: Invalid SMILES — Largest ring size is 6; macrocycle requires ring size >= 12.
+CCCCCOC(=O)N1CC(C)OCc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1,0cbaaaa6802e8723d4e3549207724092,12,520.6230000000003,37,high,0.9994,Synthesizable
+CCCCCOC(=O)N1CC(C)C=Cc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1,d5d39bd23d0c96941d1c2315961ffdcb,12,516.6350000000003,37,high,0.9995,Synthesizable
+CCCCCOC(=O)N1CC(C)CCCc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1,f1ac916b88fb89f970a5b0167d6aa135,13,532.6780000000002,38,high,0.9992,Synthesizable
+CCCCCOC(=O)N1CC(C)C=Cc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1,d5d39bd23d0c96941d1c2315961ffdcb,12,516.6350000000003,37,high,0.9995,Synthesizable
+CC[C@@H]1NC(=O)CN(C(=O)c2cnccn2)CCCNC(=O)c2ccc3nc(C)n(c3c2)CCCNC(=O)[C@@H](Cc2c[nH]c3ccccc23)NC1=O,107023e3f743361b047cbf7059af4d83,22,706.8080000000002,52,high,0.0826,Not Synthesizable
+C(#N)(#N)(#N)(#N),,,,,,,ERROR: Invalid SMILES — RDKit could not parse this SMILES.

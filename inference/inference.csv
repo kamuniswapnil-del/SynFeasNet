@@ -1,0 +1,15 @@
+smiles
+CC(=O)Oc1ccccc1C(=O)O
+CC(C)Cc1ccc(cc1)C(C)C(=O)O
+Cn1cnc2c1c(=O)n(c(=O)n2C)C
+CCO
+CC[C@@H]1NC(=O)[C@H]([C@H](O)[C@H](C)C/C=C/C)N(C)C(=O)[C@H](C(C)C)N(C)C(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](CC(C)C)N(C)C(=O)[C@@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@@H](NC(=O)[C@@H](NC1=O)[C@@H](C)O)C(C)C
+N1NNNNNNNNNNNN1
+CC(=O)N
+CC(C)NC(=O)C[C@@H]1CCN2C[C@@H]1C=CCOc1ccccc1CN(C(=O)c1ccccc1)CC2=O
+CCCCCOC(=O)N1CC(C)OCc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1
+CCCCCOC(=O)N1CC(C)C=Cc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1
+CCCCCOC(=O)N1CC(C)CCCc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1
+CCCCCOC(=O)N1CC(C)C=Cc2cccc(c2)CC(NC(=O)OC2COC3OCCC23)C(O)C1
+CC[C@@H]1NC(=O)CN(C(=O)c2cnccn2)CCCNC(=O)c2ccc3nc(C)n(c3c2)CCCNC(=O)[C@@H](Cc2c[nH]c3ccccc23)NC1=O
+C(#N)(#N)(#N)(#N)
